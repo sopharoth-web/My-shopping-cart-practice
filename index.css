@@ -1,0 +1,239 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.shopping-cart{
+    width: 1200px;
+    height: 1000px;
+    background-color: rgb(245, 244, 244);
+    margin:auto; 
+    margin-top: 20px;
+    border:2px solid rgb(249, 245, 245); 
+    border-radius: 15px;
+
+
+}
+.cart-detail{
+    width: 1100px;; 
+    height: 900px;
+    background-color: rgb(245, 244, 244);
+    margin-left: 40px;
+    margin-top: 25px; 
+    padding-left: 30px;
+
+}
+.main-text{
+    width: 95%;
+    height: auto;
+    background-color: rgb(215, 138, 138);
+    border: 2px solid rgb(246, 241, 241);
+    border-radius: 15px;
+}
+.product-summary{
+    width: 95%;
+    height: 80%;
+    background-color:rgb(245, 244, 244);
+    display: flex;
+    gap: 25px;
+    margin-top: 10px;
+
+}
+.images{
+    width: 620px;
+    height: 600px; 
+    margin-left: 15px;
+    padding-top:  15px;
+    margin-top: 15px;
+    background-color: rgb(245, 244, 244);
+
+}
+.order-summary{
+    width: 400px;
+    height: 450px;
+    background-color: rgb(200, 200, 201);
+    margin-top: 45px;
+    padding-left: 15px;
+}
+
+.image-box-parents{
+    width: 600px ;
+    height: 180px;
+    border: 2px solid rgb(238, 236, 236);
+    border-radius: 15px;
+    margin-top: 15px;
+    display: flex;
+}
+.image-box{
+    width: 150px;
+    height: 150px;
+    border: 2px solid rgb(245, 244, 244);
+    border-radius: 15px;
+    margin: 10px;
+    overflow: hidden;
+}
+.image-box img{
+    width:100%; 
+    height: 100%;
+    object-fit: cover;
+
+}
+.name-parents{
+    width: 390px;
+    height: 150px;
+    border: 2px solid rgb(245, 244, 244);
+    margin-top: 10px;
+    border-radius: 15px;
+    padding-left: 10px;
+
+}
+.brand-delete{
+    display: flex;
+    gap: 300px;
+
+}
+.trash{
+    margin-top: 12px;
+    color: rgb(149, 147, 147);
+}
+.brand-tag{
+    color: rgb(159, 156, 156);
+    font-size: small;
+    font-style: italic;
+}
+.pro1-name{
+    font-size: large;
+    color: rgb(84, 76, 76);
+    font-weight: bold;
+    margin-top: 0%;
+    
+}
+.price{
+    color: black;
+    font-weight: bold;
+   
+}
+
+.total-price{
+    color: rgb(228, 182, 97);
+    font-weight: bold;
+}
+
+.minus{
+    width: 15px;
+    height: 15px;
+    border: 1px solid gray;
+    border-radius: 5px 0px 0px 5px;
+    box-shadow: none;
+    background-color: rgb(219, 219, 219);
+    
+
+}
+.number{
+    width: 20px;
+    height: 15px;
+    border: 1px solid gray;
+    padding-left: 10px;
+    font-size: small;
+    box-shadow: none;
+    font-weight: bold;
+    background-color: rgb(242, 237, 237);
+}
+.plus{
+    width: 15px;
+    height: 15px;
+    background-color: rgb(219, 219, 219);
+    border: 1px solid gray;
+    border-radius: 0px 5px 5px 0px;
+    box-shadow: none;
+
+}
+.quantity-box{
+    display: flex;
+    margin-top: 18px;
+}
+.quantity-total{
+    margin-top: 0%;
+    display: flex;
+    gap: 230px;
+}
+.text-price{
+    display: flex;
+    gap: 170px;
+}
+.text-order{
+    font-size: medium;
+    font-style: italic;
+    font-weight: bold;
+    color: rgb(56, 54, 54);
+}
+.line{
+    color: rgb(241, 241, 241);
+    width: 350px;
+    margin-left: none;
+}
+.percentage{
+    font-size: small;
+   
+}
+.total{
+    display: flex;
+    gap: 250px;
+}
+.check-out{
+    width: 360px;
+    height: 50px;
+    background-color: rgb(215, 138, 138);
+    border-radius: 20px; 
+}
+.text-checkout{
+    font-size: medium;
+    padding-left: 120px;
+    padding-top: 15px;
+    font-weight: bold;
+}
+.continue{
+    padding-left: 120px;
+    font-style: italic;
+}
+.coupon-code{
+    width: 170px;
+    height: 35px; 
+    background-color: rgb(202, 197, 197);
+    padding-left: 10px;
+    padding-bottom: 10px;
+    border-radius: 15px;
+}
+.apply-coupon{
+    width: 110px ;
+    height: 35px;
+    background-color: rgb(215, 138, 138);
+    padding-left: 10px;
+    padding-bottom: 10px;
+    border-radius: 15px;
+}
+.clear{
+    
+}
+.code-apply{
+    display: flex;
+    gap: 10px;
+}
+
+.display-coupon{
+    display: flex;
+    margin-top: 15px;
+    gap: 150px;
+    
+}
+.Head-name{
+   padding-left: 450px;
+   font-size:xx-large;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.shoppingcart{
+    color: rgb(84, 76, 76);
+    padding-left: 10px;
+}
+.coupon{
+    color: rgb(110, 106, 106);
+}
